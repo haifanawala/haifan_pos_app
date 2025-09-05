@@ -1,0 +1,7 @@
+- [x] Add receipt route in routes/web.php
+- [x] Add receipt method in OrderController
+- [x] Create resources/views/pesanan/receipt.blade.php
+- [x] Edit resources/views/pesanan/show.blade.php to add print receipt button
+- [x] Fix route parameter mismatch in show.blade.php
+- [x] Clear route and view cache
+- [ ] Implement receipt functionality

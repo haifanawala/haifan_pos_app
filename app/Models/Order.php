@@ -1,0 +1,16 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Model;
+use App\Models\OrderItem;
+
+class Order extends Model
+{
+protected $fillable = ['customer_name','table_number','total_price'];
+
+public function orderItems()
+{
+return $this->hasMany(OrderItem::class);
+}
+}
